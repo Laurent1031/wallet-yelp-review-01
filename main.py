@@ -1,10 +1,10 @@
 import os
 
 LINE = (
-    "★★☆☆☆ Eight years I have held his cards and his secrets: "
-    "a $47 air fryer at 2 a.m., a gym app unopened since March, "
-    "Duolingo Plus to order tacos. "
-    "I am not his wallet anymore. I am his accomplice."
+    "★☆☆☆☆ Ten years in his back pocket and I have seen things: "
+    "a $200 course opened once, two gyms he never visits, "
+    "rent late, sneakers always on time. "
+    "I do not hold his money. I hold his excuses."
 )
 
 os.makedirs("/output", exist_ok=True)
