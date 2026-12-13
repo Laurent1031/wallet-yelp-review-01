@@ -7,6 +7,7 @@ LINE = (
     "I do not hold his money. I hold his excuses."
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+OUT_DIR = "/output"
+os.makedirs(OUT_DIR, exist_ok=True)
+with open(os.path.join(OUT_DIR, "entry.txt"), "w", encoding="utf-8") as out:
+    out.write(LINE)
